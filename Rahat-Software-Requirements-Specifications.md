@@ -1,3 +1,4 @@
-## Rahat - Software Requirements Specifications
+Here is our Whitepaper and SRS document  
 
-This document is expected to be available on October 2020.
+[Rahat - SRS Document](https://docs.google.com/document/d/107Kws7XdImu-EN6x5x6znN7_zTQskRPFloMqrsutA0I/edit?rm=minimal)  
+[Rahat - Whitepaper](https://docs.google.com/document/d/1Rxr-Ws194jyfZ2-f2Ne4EYoIoefVccTdpf40C4LFqPQ/edit?rm=minimal)
