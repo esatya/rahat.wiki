@@ -15,7 +15,7 @@ Rahat’s main features are:
 ## How does Rahat work?
 ![How Rahat works](https://rahat.esatya.io/assets/images/Rahat-Ecosystem.png)
 
-# Github links for Rahat Projects
+## Github links for Rahat Projects
 - Rahat Server - https://github.com/esatya/rahat
 - Rahat Agency Dashboard - https://github.com/esatya/rahat-agency
 - Rahat Vendor Web App - https://github.com/esatya/rahat-vendor
