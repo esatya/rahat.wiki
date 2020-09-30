@@ -9,6 +9,12 @@ Rahat’s main features are:
 - Transaction data in blockchain network to verify the flow of tokens.
 - A platform for local authorities & aid agencies to connect.
 
+## Rahat Introduction
+[![Rahat video](https://pbs.twimg.com/media/EjL6G-iVcAAO6DC?format=jpg&name=large)](http://www.youtube.com/watch?v=L5x8niArqgs "Rahat video")
+
+## How does Rahat work?
+![How Rahat works](https://rahat.esatya.io/assets/images/Rahat-Ecosystem.png)
+
 # Github links for Rahat Projects
 - Rahat Server - https://github.com/esatya/rahat
 - Rahat Agency Dashboard - https://github.com/esatya/rahat-agency
@@ -16,5 +22,7 @@ Rahat’s main features are:
 - Rahat Blockchain-based OTP Service - https://github.com/esatya/rahat-otp
 
 ## More Information on Rahat
-[Rahat Team Structure](https://github.com/esatya/rahat/wiki/Rahat-Team)
-[Our Pilot Program Reports](https://github.com/esatya/rahat/wiki/Pilot-Reports)
+- [Rahat Team Structure](https://github.com/esatya/rahat/wiki/Rahat-Team)
+- [Our Pilot Program Reports](https://github.com/esatya/rahat/wiki/Pilot-Reports)
+
+Last updated: 9/1/2020
