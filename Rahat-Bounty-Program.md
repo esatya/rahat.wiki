@@ -1,3 +1,3 @@
-## Rahat Bounty Program
+Rahat Bounty Program is one of our most important quality assurance program where we encourage community members to find any security flaws in the system.
 
-This document is expected to be available on Feb 2021.
+_This document is work in progress and is expected completed on Feb 2021._
