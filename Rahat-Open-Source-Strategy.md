@@ -4,4 +4,4 @@ Open Source community has given many fine solutions. We, Rumsan team, are direct
 
 Rahat is on track to be released as an open source solution by Q1 2021 We have just completed two pilot programs and results are very encouraging. We are currently studying different Open Source License options to understand and evaluate which one will be the best license for long-term sustainabilty of the software. Our goal is to take this decision by Q1 2021. 
 
-_The document currently work in progress and expected to be released in February - 2021_
+_The document currently work in progress and expected to be released in April - 2021_
