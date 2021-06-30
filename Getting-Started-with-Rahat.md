@@ -4,7 +4,7 @@ Rahat is a web-based application with node-js as backend and uses truffle as a t
 It uses MongoDB as a database for regular non-blockchain data persistence and solidity smart contract to execute transactions on Ethereum blockchain.
 
 ## Pre-requisite
-To run Rahat in your system please make user you have following app and libraries installed.
+To run Rahat in your system please make sure you have the following app and libraries installed.
 
 - ```Node-js --version == 10.18.1```
 - ```Yarn --version == 1.21.1```
@@ -12,9 +12,9 @@ To run Rahat in your system please make user you have following app and librarie
 - ```Truffle --version == 5.1.22```
 
 ## Installing Rahat Server
-To setup this software on your machine locally:  
+To set up this software on your machine locally:  
 1. Clone this repository https://github.com/esatya/rahat
-2. Create a folder named ‘config’ on root of this repository and add local.json file. Add the configuration below.
+2. Create a folder named ‘config’ on the root of this repository and add a local.json file. Add the configuration below.
 ```
 {
 	"app": {
@@ -50,18 +50,18 @@ _If you are trying this in your local machine, please install [Ganache](https://
 
 ## Installing Rahat Agency Dashboard
 1. Clone this repository https://github.com/esatya/rahat-agency
-2. Update .env file to add url of your Rahat server
+2. Update .env file to add URL of your Rahat server
     ```REACT_APP_API_SERVER=http://localhost:3800```
 
 2.  Install required dependencies and compile smart contracts
-    ```yarn inetall```
+    ```yarn install``
 
 3. Start the server
     ```yarn start```
     
 4. Now, in your browser go to http://localhost:3000 and follow the setup instructions on screen.
 
-The document is still work in progress.  
-For draft of user manual click here https://bit.ly/3ieVPfJ
+The document is still a work in progress.  
+For a draft of the user manual click here https://bit.ly/3ieVPfJ
 
 Last updated: 9/1/2020
