@@ -27,7 +27,7 @@ Rahat’s main features are:
 
 ## More Information on Rahat
 
-- [Rahat Team Structure](https://github.com/esatya/rahat/wiki/Rahat-Team)
-- [Our Pilot Program Reports](https://github.com/esatya/rahat/wiki/Pilot-Reports)
+- [Rahat Team Structure](Rahat-Team)
+- [Our Pilot Program Reports](Pilot-Reports)
 
 Last updated: 7/1/2021
