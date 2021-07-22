@@ -2,6 +2,6 @@
 
 We have a very enthusiastic team, working hard to change the aid distribution and cash voucher programs for better, using the frontier technologies.
 
-![Rahat Team](https://pbs.twimg.com/media/EjL2N4nUwAEuhqG?format=jpg&name=large)
+![Rahat Team](https://assets.rumsan.com/esatya/rahat-org-charthigh.jpg)
 
-Last updated: 9/1/2020
+Last updated: 07/22/2021
