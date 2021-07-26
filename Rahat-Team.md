@@ -4,4 +4,4 @@ We have a very enthusiastic team, working hard to change the aid distribution an
 
 ![Rahat Team](https://assets.rumsan.com/esatya/rahat-org-charthigh.jpg)
 
-Last updated: 07/22/2021
+Last updated: 07/26/2021
