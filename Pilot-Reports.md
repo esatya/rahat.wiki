@@ -6,6 +6,6 @@ In the last few months, the Rahat team carried out 6 pilots of aid distribution 
 
 Till date Rahat has provided aid to 220+ households. We have collaborated with  vendors, local mobilizers and aid agencies during the pilot. About 90% of beneficiaries were satisfied with the process of the aid provided and were happy about the fact that they did not have to wait for their turn to collect their aid. Our biggest learning from these pilot projects was, social mobilizers add value and accountability to aid distribution programs so we need to build social mobilizer app to delegate responsibilities and make the process easier. 
 
-You can find the detailed pilot report here: [Pilot Report ](https://drive.google.com/file/d/1pd8bW1bGWVmP51HjEYFGvfuhn2jIvTXw/view?usp=sharing) 
+You can find the detailed pilot report here: [Pilot Report ](https://drive.google.com/file/d/1_SnANpWcPXBJM8T5nZMH7QFiY2-XxBT4/view?usp=sharing) 
 
 Last updated: 07/26/2021
