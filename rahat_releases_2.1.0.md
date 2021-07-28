@@ -4,7 +4,7 @@ _28 July 2021_
 
 **Rahat release version 2.1.0**
 
-We’re very excited to share that Rahat will release new features and improvements every month. In this release, we have improvised the User Experience for Rahat agency app, Reporting, updated User Management, and resolved minor bugs. 
+We’re very excited to share that Rahat will be posting release blogs for new features and improvements every month. In this release, we have improvised the User Experience for Rahat agency app, Reporting, updated User Management, and resolved minor bugs. 
 
 ## Improvisation of User Experience 
 The foremost accomplishment of every application is a better user experience. With constant feedback and suggestions from the end-user, we realize how we can improvise the user experience. In Rahat 2.0, we have updated our **Rahat Agency App** with a better UI. The whole Agency app has been redesigned with a much better look and feel. Along with that, a **Bulk Token Issue token** has been added to the system which helps to issue tokens to beneficiaries at once. 
