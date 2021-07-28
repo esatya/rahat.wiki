@@ -22,6 +22,6 @@ Along with the improvements, we have resolved some of the minor bugs in the appl
 - Reload login QR-code if the web-socket client id expires.
 - Role update and bug fixes.
 
-For more details, you can view our Release Note.
+For more details, you can view our [Release Note](https://github.com/esatya/rahat/releases/tag/v2.1.0)
 
-Last Update: 28/07/2021
+Last Update: 07/28/2021
