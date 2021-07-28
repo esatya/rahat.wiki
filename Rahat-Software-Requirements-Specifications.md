@@ -6,4 +6,4 @@ Here is our Whitepaper and SRS document
 [Rahat - Whitepaper](https://docs.google.com/document/d/1Rxr-Ws194jyfZ2-f2Ne4EYoIoefVccTdpf40C4LFqPQ/edit?rm=minimal)<br>
 [Rahat - SRS Document V2.0](https://drive.google.com/file/d/1L7JTLXK4a2QInSqwUbfmqGZtGwzR5xF8/view?usp=sharing)  
 
-Last updated: 28/07/2021
+Last updated: 07/28/2021
