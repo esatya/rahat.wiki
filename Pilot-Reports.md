@@ -12,4 +12,4 @@ Here are the reports of our latest pilot: <br>
 You can find the detailed pilot report here: <br>
 [Pilot Report ](https://drive.google.com/file/d/1_SnANpWcPXBJM8T5nZMH7QFiY2-XxBT4/view?usp=sharing)<br>
  
-Last updated: 08/23/2021
+Last updated: 09/28/2021
