@@ -8,7 +8,7 @@ Till date Rahat has provided aid to 250+ households. We have collaborated with v
 Here are the reports of our latest pilot: <br>
 [Rahat Pilot 10.0](https://bit.ly/3wjSWD9)<br>
 [Rahat Pilot 9.0](https://bit.ly/3El9q0K) <br>
-[Rahat Pilot 8.0](https://drive.google.com/file/d/17sa-aXgraZlMOZxKce3KpY_Qme9KQPvR/view?usp=sharing)<br>
+[Rahat Pilot 8.0](https://docs.google.com/presentation/d/19MN2qtpzB3e6w4ZF2ZeIyh740LKV2L7vHh5mmrIRd-4/edit?usp=sharing)<br>
 [Rahat Pilot 7.0](https://drive.google.com/file/d/11m3eMGlb2mz4OKckJt_RM9Y4GqlP1N6q/view?usp=sharing)
 
 You can find the detailed pilot report here: <br>
