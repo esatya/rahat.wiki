@@ -3,10 +3,10 @@ Rahat, which means relief in the Nepali language, is a digital relief distributi
 
 In the last few months, the Rahat team carried out 11 pilots of aid distribution to many underprivileged and vulnerable communities. Our objectives of carrying out these pilot projects are to conduct relief distribution using blockchain technology to the underserved and unbanked population and test the operation, functionalities, and efficiency of the Rahat system. We also tested usage of QR codes and OTPs in rural and urban areas and assessed the practicality of CVA as an emergency response. 
 
-Till date Rahat has provided aid to 250+ households. We have collaborated with vendors, local mobilizers, and aid agencies during the pilot. About 92% of beneficiaries were satisfied with the process of the aid provided and were happy about the fact that they did not have to wait for their turn to collect their aid. Our biggest learning from these pilot projects was, social mobilizers add value and accountability to aid distribution programs so we built a social mobilizer app to delegate responsibilities and make the process easier. We also realized the need for language options (English, Nepali) in our app which would be easier for end-users to understand and use the app.
+Till date Rahat has provided aid to 400+ households. We have collaborated with vendors, local mobilizers, and aid agencies during the pilot. About 80% of beneficiaries were satisfied with the process of the aid provided and were happy about the fact that they did not have to wait for their turn to collect their aid. Our biggest learning from these pilot projects was, social mobilizers add value and accountability to aid distribution programs so we built a social mobilizer app to delegate responsibilities and make the process easier. We also realized the need for language options (English, Nepali) in our app which would be easier for end-users to understand and use the app.
  
 Here are the reports of our latest pilot: <br>
-[Rahat Pilot 11.0](https://drive.google.com/file/d/1wKuvRqx1E-Kiu8wfsQUE6NBk8rdKpWap/view?usp=sharing)<br>
+[Rahat Pilot 11.0](https://docs.google.com/presentation/d/1U2z2Q5cvPSLCDPh4_enwqRqFUixjbNZWCqHSLg2dlV8/edit#slide=id.ge8193bbdd3_0_2)<br>
 [Rahat Pilot 10.0](https://bit.ly/3wjSWD9)<br>
 [Rahat Pilot 9.0](https://bit.ly/3El9q0K) <br>
 [Rahat Pilot 8.0](https://bit.ly/3HfjqdU)<br>
