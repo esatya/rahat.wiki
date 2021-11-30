@@ -10,4 +10,5 @@ KoBotoolbox is mostly used by humanitarian, aid organizations for data collectio
 **Google Sheet**<br>
 Google Sheet/Excel is the most used data collection tool worldwide. Integration of Google Sheet in Rahat lets the agencies upload the excel formatted file containing the data of beneficiaries. This has improved the user experience as the aid agency can onboard a large number of beneficiaries at a time. 
 
+`The document currently is a work in progress. `<br>
 Last updated: 11/30/2021
