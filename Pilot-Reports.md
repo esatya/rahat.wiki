@@ -11,7 +11,7 @@ Here are the reports of our latest pilot: <br>
 [Rahat Pilot 9.0](https://drive.google.com/file/d/1bvKDSt8dsKCG0Ww3_ngx0Al9iqm40dGO/view?usp=sharing) <br>
 [Rahat Pilot 8.0](https://drive.google.com/file/d/17sa-aXgraZlMOZxKce3KpY_Qme9KQPvR/view?usp=sharing)<br>
 [Rahat Pilot 7.0](https://drive.google.com/file/d/1sNrOInNEgeR5KmKCs7mCGpUW5USLpyrr/view?usp=sharing)<br>
-[Rahat Pilot 5.0](https://drive.google.com/file/d/1LLRsXKPC4oYp-_YGXibAarUjUP0vnMzm/view?usp=sharing)<br>
+[Rahat Pilot 5.0 & 6.0](https://drive.google.com/file/d/1LLRsXKPC4oYp-_YGXibAarUjUP0vnMzm/view?usp=sharing)<br>
 [Rahat Pilot 4.0](https://drive.google.com/file/d/1xgM6lGjHVK9Fb0UfireueokBXaaYRMpI/view?usp=sharing)<br>
 [Rahat Pilot 3.0](https://drive.google.com/file/d/1OS8uZiO-zrclpbQutF86mD0jjlB4eS5M/view?usp=sharing)<br>
 [Rahat Pilot 1.0 & 2.0](https://drive.google.com/file/d/1wKE3DF5zyNkUr7nM1f8xbZt-mKsHPcHi/view?usp=sharing)<br>
