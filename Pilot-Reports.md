@@ -6,6 +6,7 @@ In the last few months, the Rahat team carried out 11 pilots of aid distribution
 Till date Rahat has provided aid to 400+ households. We have collaborated with vendors, local mobilizers, and aid agencies during the pilot. About 80% of beneficiaries were satisfied with the process of the aid provided and were happy about the fact that they did not have to wait for their turn to collect their aid. Our biggest learning from these pilot projects was, social mobilizers add value and accountability to aid distribution programs so we built a social mobilizer app to delegate responsibilities and make the process easier. We also realized the need for language options (English, Nepali) in our app which would be easier for end-users to understand and use the app.
  
 Here are the reports of our latest pilot: <br>
+[Rahat Pilot 12.0](https://drive.google.com/file/d/1PLLzAKPolXvH_g_ptOYaLkNOxe9pcbbu/view?usp=sharing)<br>
 [Rahat Pilot 11.0](https://drive.google.com/file/d/1QUo6FXwh4h2NVFCFQ62KcdZE-e-DkbKJ/view?usp=sharing)<br>
 [Rahat Pilot 10.0](https://drive.google.com/file/d/1WBoedmK01byRQPb07wtg6FVDEvxCa_2G/view?usp=sharing)<br>
 [Rahat Pilot 9.0](https://drive.google.com/file/d/1bvKDSt8dsKCG0Ww3_ngx0Al9iqm40dGO/view?usp=sharing) <br>
