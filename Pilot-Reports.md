@@ -1,10 +1,9 @@
-# Overview 
-Rahat, which means relief in the Nepali language, is a digital relief distribution management system. Rahat uses mobile-based blockchain technology to enable relief distribution digitally by sending the digital tokens to the beneficiaries using a One-Time-Password (OTP) or QR code. Our system, Rahat, provides a very simple, efficient, and transparent process to support underserved communities, unbanked populations and ensure that they get the most out of the aid that is given to them. 
+Rahat, which means relief in the Nepali language, is an open-source blockchain-based cash and voucher assistance platform.  Our goal is to strengthen humanitarian aid efforts with greater financial inclusion. Rahat uses blockchain-based mobile tokens to enable efficient and transparent relief distribution to support underserved and unbanked populations, ensuring that aid goes to the ones who need it the most.
 
-In the last few months, the Rahat team carried out 17 pilots of aid distribution to many underprivileged and vulnerable communities. Our objectives of carrying out these pilot projects are to conduct relief distribution using blockchain technology to the underserved and unbanked population and test the operation, functionalities, and efficiency of the Rahat system. We also tested usage of QR codes and OTPs in rural and urban areas and assessed the practicality of CVA as an emergency response. 
+In the past two years, the Rahat team has completed 17 pilot programs partnering with 55+ organizations and institutions targeting vulnerable communities of rural and urban areas in Nepal. Our objectives while conducting the pilot programs have been to test the operation, functionalities, and efficiency of the Rahat system. We’ve also tested the usage of QR codes and OTPs in rural and urban areas as well as assessed the practicality of CVA as an emergency response.
 
-Till date Rahat has provided aid to 4100+ households. We have collaborated with vendors, local mobilizers, and aid agencies during the pilot. About 80% of beneficiaries were satisfied with the process of the aid provided and were happy about the fact that they did not have to wait for their turn to collect their aid. Our biggest learning from these pilot projects was, social mobilizers add value and accountability to aid distribution programs so we built a social mobilizer app to delegate responsibilities and make the process easier. We also realized the need for language options (English, Nepali) in our app which would be easier for end-users to understand and use the app.
- 
+To date, Rahat has provided aid to 4100+ beneficiaries. The time taken for aid distribution in Nepal has been reduced by 92% by utilizing the Rahat system. Participating aid agencies were able to monitor aid distribution in real-time through Rahat, which was a missing component in their previous models. One of our biggest learnings from the pilot projects was realizing the importance of social mobilizers in adding value and accountability to aid distribution programs. So, we’ve built a social mobilizer app to delegate responsibilities and make the process easier. We also realized the need for language options (English, Nepali) in our app which would make it easier for our end-users to understand and use the app.
+
 Here are the reports of our latest pilot: <br>
 [Rahat Pilot 13.0](https://drive.google.com/file/d/1KbLeyWB_1zlm-EM_aHI-hBmyXSn9KL3u/view?usp=sharing)<br>
 [Rahat Pilot 12.0](https://drive.google.com/file/d/1PLLzAKPolXvH_g_ptOYaLkNOxe9pcbbu/view?usp=sharing)<br>
@@ -21,4 +20,4 @@ Here are the reports of our latest pilot: <br>
 You can find the detailed pilot report here: <br>
 [Pilot Report ](https://drive.google.com/file/d/1_SnANpWcPXBJM8T5nZMH7QFiY2-XxBT4/view?usp=sharing)<br>
  
-Last updated: 02/18/2022
+Last updated: 05/10/2022
