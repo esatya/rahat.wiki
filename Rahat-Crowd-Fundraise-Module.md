@@ -4,4 +4,8 @@ Decentralized fundraising is one of the very compelling use cases for Rahat. Dur
 ## The Flow Diagram
 ![The Decentralized Rahat Flow](https://pbs.twimg.com/media/EjPUzTXU4AMPyfl?format=png&name=medium)
 
-_The document currently work in progress and expected to complete in Q4 - 2021_
+[Here is Rahat Crowdfunding Platform Concept Note. ](https://docs.google.com/document/d/12tKWBizRZkaBkNQa3R4QYphIalm1B-0fWPySsBpNVHE/edit?usp=sharing)
+
+Click here to check the [Rahat-fundraise github repository. ](https://github.com/esatya/rahat-fundraise)
+
+Updated : 06/01/2022
